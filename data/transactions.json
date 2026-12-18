@@ -1,0 +1,14 @@
+[
+  {"amount": 50000.0, "category": "зарплата", "date": "2026-11-05", "type": "income"},
+  {"amount": 15000.0, "category": "аренда", "date": "2026-11-06", "type": "expense"},
+  {"amount": 3500.0, "category": "продукты", "date": "2026-11-10", "type": "expense"},
+  {"amount": 1200.0, "category": "транспорт", "date": "2026-11-12", "type": "expense"},
+  {"amount": 5000.0, "category": "развлечения", "date": "2026-11-15", "type": "expense"},
+  {"amount": 12000.0, "category": "фриланс", "date": "2026-11-18", "type": "income"},
+  {"amount": 2800.0, "category": "продукты", "date": "2026-11-21", "type": "expense"},
+  {"amount": 950.0, "category": "транспорт", "date": "2026-11-24", "type": "expense"},
+  {"amount": 4200.0, "category": "здоровье", "date": "2026-11-28", "type": "expense"},
+  {"amount": 52000.0, "category": "зарплата", "date": "2026-12-05", "type": "income"},
+  {"amount": 15000.0, "category": "аренда", "date": "2026-12-06", "type": "expense"},
+  {"amount": 4100.0, "category": "продукты", "date": "2026-12-09", "type": "expense"}
+]
